@@ -24,6 +24,16 @@
 | 구성 | 15개 섹션의 원페이지 |
 | 메뉴 | About, Services, Portfolio, Awards, Blog, Contact |
 
+## 🖼️ 화면
+
+<p align="center">
+  <img src="docs/images/main.jpg" width="800" alt="첫 화면" />
+</p>
+
+| 서비스 소개 | 셔플 갤러리 | 사진 크게 보기 |
+| :---: | :---: | :---: |
+| <img src="docs/images/services.jpg" width="270" alt="서비스 소개 화면" /> | <img src="docs/images/gallery.jpg" width="270" alt="셔플 갤러리 화면" /> | <img src="docs/images/modal.jpg" width="270" alt="사진 모달 화면" /> |
+
 ## ✨ 주요 기능
 
 ### 셔플 갤러리
@@ -86,7 +96,8 @@ photography_8
 │   └── response.scss           # 반응형 스타일
 ├── css/                        # 컴파일된 CSS
 ├── img/                        # 이미지
-└── fonts/                      # 아이콘 폰트
+├── fonts/                      # 아이콘 폰트
+└── docs/images/                # README 이미지
 ```
 
 ## ▶️ 실행 방법
